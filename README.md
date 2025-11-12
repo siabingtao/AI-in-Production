@@ -34,7 +34,7 @@ To test:
 ![alt text](image-1.png)
 - OR using curl
     ```
-    curl -X POST "http://localhost:8000/analyze/" \ 
+    curl -X POST "http://localhost:8000/analyse/" \ 
          -H 'Content-Type: application/json' \
          -d '{"review_text": "INPUT_TEXT_TO_BE_ANALYSED_HERE",
          "max_length": 100,
