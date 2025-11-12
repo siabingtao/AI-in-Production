@@ -1,0 +1,51 @@
+--- Python ---
+
+Byte-compiled / optimized / DLL files
+
+pycache/
+*.pyc
+
+--- Virtual Environments ---
+
+venv, .venv, etc.
+
+venv/
+*.venv/
+.venv/
+
+--- Python-Version (pyenv) ---
+
+.python-version
+
+--- UV (Package Manager) ---
+
+Lock file and TOML should be local if requirements.txt is the source of truth
+
+uv.lock
+pyproject.toml
+
+--- OS-specific ---
+
+macOS
+
+.DS_Store
+
+Windows
+
+Thumbs.db
+
+--- IDEs ---
+
+VS Code
+
+.vscode/
+
+PyCharm
+
+.idea/
+
+--- Environment Variables ---
+
+Never commit .env files!
+
+.env
