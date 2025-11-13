@@ -4,7 +4,7 @@ Project Submission for a Red Dragon AI Course that requires the use of a contain
 I chose to use FastAPI and uvicorn for my web server, HuggingFace transformers for my deep learning models, and Docker for containerisation.
 
 # Key Features:
-### 1. The FastAPI exposes an endpoint that accepts any text, which then returns:
+### 1. The FastAPI exposes an endpoint that accepts a text review (e.g., food, movies, ..) and returns:
 - Sentiment analysis: Emotional tone of the review (positive/negative/neutral) and a confidence score
 - Text summarisation: Condensed summary of review
 ### 2. The entire application is packaged into a Docker image
